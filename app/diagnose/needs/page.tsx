@@ -15,6 +15,7 @@ import { Textarea } from "@/components/ui/textarea";
 import { Label } from "@/components/ui/label";
 import { Badge } from "@/components/ui/badge";
 import { useAppStore } from "@/lib/store";
+import { apiUrl } from "@/lib/utils";
 
 const TAG_OPTIONS = [
   "新規客を増やしたい",
@@ -50,7 +51,7 @@ export default function NeedsPage() {
     setNeeds(tags, freeText);
     setLoading(true);
     try {
-      const res = await fetch("/api/diagnose", {
+      const res = await fetch(apiUrl("/api/diagnose"), {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({

@@ -32,6 +32,7 @@ import {
 import { Form2DraftSchema } from "@/lib/ai/schemas";
 import { getSubsidy } from "@/lib/data/subsidies";
 import { useAppStore } from "@/lib/store";
+import { apiUrl } from "@/lib/utils";
 import type { ReviewResult } from "@/lib/domain/types";
 
 export default function OutputPage() {
@@ -53,7 +54,7 @@ export default function OutputPage() {
   const startedRef = useRef(false);
 
   const { object, submit, isLoading } = useObject({
-    api: "/api/draft/generate",
+    api: apiUrl("/api/draft/generate"),
     schema: Form2DraftSchema,
   });
 
@@ -96,7 +97,7 @@ export default function OutputPage() {
   async function handleReview() {
     setReviewing(true);
     try {
-      const res = await fetch("/api/draft/review", {
+      const res = await fetch(apiUrl("/api/draft/review"), {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
