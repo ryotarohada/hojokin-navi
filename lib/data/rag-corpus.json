@@ -1,0 +1,127 @@
+[
+  {
+    "id": "koubo_basic_spec",
+    "doc_type": "koubo_point",
+    "title": "持続化補助金〈一般型・通常枠〉第20回の基本仕様",
+    "subsidyId": "jizokuka_r20",
+    "source_url": "https://www.jizokukahojokin.info/",
+    "text": "小規模事業者持続化補助金〈一般型・通常枠〉第20回の基本仕様。補助上限は通常枠50万円（各種特例の活用で上乗せ。創業型は最大250万円）。補助率は2/3（賃金引上げ特例の適用かつ赤字事業者は3/4）。申請方法は電子申請のみ（Jグランツ）で郵送は不可、GビズIDプライムの取得が必要。公募要領公開は2026年5月27日、申請受付は2026年11月5日から12月15日17時まで、様式4（事業支援計画書）の発行受付締切は2026年12月4日で申請締切の約1週間前。金額・日程は公募回で変わるため必ず最新の公募要領で確認すること。"
+  },
+  {
+    "id": "koubo_small_business_def",
+    "doc_type": "koubo_point",
+    "title": "小規模事業者の定義（従業員数）",
+    "subsidyId": "jizokuka_r20",
+    "source_url": "https://www.jizokukahojokin.info/",
+    "text": "小規模事業者の定義は常時使用する従業員の数で判定する。商業・サービス業（宿泊業・娯楽業を除く）は5人以下、宿泊業・娯楽業は20人以下、製造業・建設業・運送業・その他は20人以下。業種は日本標準産業分類の名称ではなく事業の実態で判断し、区分が難しいものは製造業その他（20人以下）を用いる。"
+  },
+  {
+    "id": "koubo_purpose",
+    "doc_type": "koubo_point",
+    "title": "補助対象となる取組の考え方",
+    "subsidyId": "jizokuka_r20",
+    "source_url": "https://www.jizokukahojokin.info/",
+    "text": "持続化補助金は、小規模事業者が自ら作成した経営計画に基づいて行う販路開拓や生産性向上（業務効率化）の取組を支援する。単なる経費補填ではなく、経営課題の解決と持続的な経営につながる取組であることが求められる。販路開拓の例として広告宣伝、ウェブサイト・ネット販売の構築、新商品開発、展示会出展、店舗改装などがある。"
+  },
+  {
+    "id": "koubo_scoring",
+    "doc_type": "koubo_point",
+    "title": "加点・審査で重視される点",
+    "subsidyId": "jizokuka_r20",
+    "source_url": "https://www.jizokukahojokin.info/",
+    "text": "審査では、自社の経営状況や強みを適切に把握できているか、その強みを踏まえた経営方針・目標になっているか、補助事業の取組内容が経営課題と整合し具体的かつ実現可能かが重視される。汎用的・抽象的な記述ではなく、事業者固有の具体例や根拠に基づく記述が評価される。"
+  },
+  {
+    "id": "review_checklist_main",
+    "doc_type": "review_checklist",
+    "title": "様式2 審査観点チェックリスト",
+    "subsidyId": "jizokuka_r20",
+    "source_url": "https://www.jizokukahojokin.info/",
+    "text": "様式2のセルフチェック観点。(1) 経営状況・自社の強みを適切に把握しているか。(2) 強みを踏まえた経営方針・目標になっているか。(3) 補助事業の取組内容が経営課題と整合し、具体的・実現可能か。弱点の典型例：強みが一般論で具体例が薄い、顧客ニーズの根拠が曖昧、取組と効果のつながりが不明確、数値の裏付けがない。これらは事業者本人への追質問で具体化する。"
+  },
+  {
+    "id": "example_food",
+    "doc_type": "form2_example",
+    "title": "様式2 記載例（飲食業・カフェ）",
+    "industry": "food",
+    "subsidyId": "jizokuka_r20",
+    "source_url": "https://www.jizokukahojokin.info/",
+    "text": "【飲食業・カフェの記載例（デモ用）】企業概要：地域に根ざした自家焙煎珈琲のカフェ。常連客と近隣の来訪者が中心。顧客ニーズと市場の動向：在宅勤務の増加で日中の落ち着いた居場所需要が高まる一方、近隣に競合チェーンが出店。強み：店主自らが焙煎する豆と地元食材を使った季節メニュー、常連との関係性。経営方針・目標：自家焙煎という強みを活かし新規客を獲得し平日昼の来店を増やす。事業名：自家焙煎を核とした新規客向けの情報発信と店頭体験の強化。販路開拓：SNSと地域情報サイトでの発信、店頭での試飲体験とテイクアウト導線づくり。効果：新規来店者数と平日昼の客数の増加による売上向上。"
+  },
+  {
+    "id": "example_retail",
+    "doc_type": "form2_example",
+    "title": "様式2 記載例（小売業）",
+    "industry": "retail",
+    "subsidyId": "jizokuka_r20",
+    "source_url": "https://www.jizokukahojokin.info/",
+    "text": "【小売業の記載例（デモ用）】企業概要：地域の生活雑貨を扱う小売店。顧客ニーズと市場の動向：ネット通販の普及で来店客が減る一方、対面で選びたい層は根強い。強み：目利きによる商品選定と接客、地域での認知。経営方針・目標：実店舗の強みを活かしつつネットでの販路を新設する。事業名：実店舗の目利きを活かしたオンライン販路の新設。販路開拓：ECサイト構築と商品撮影、SNS連動の告知。効果：商圏外の新規顧客獲得による売上の上乗せ。"
+  },
+  {
+    "id": "example_manufacturing",
+    "doc_type": "form2_example",
+    "title": "様式2 記載例（製造業）",
+    "industry": "manufacturing",
+    "subsidyId": "jizokuka_r20",
+    "source_url": "https://www.jizokukahojokin.info/",
+    "text": "【製造業の記載例（デモ用）】企業概要：金属部品の小規模加工業。既存取引先への部品供給が中心。顧客ニーズと市場の動向：短納期・小ロットへの対応ニーズが増加。強み：多品種少量への対応力と熟練の加工技術。経営方針・目標：技術力を対外的に示し新規取引先を開拓する。事業名：加工技術を訴求する展示会出展と技術紹介資料の整備。販路開拓：展示会出展、技術紹介サイトとサンプル提示。業務効率化：受発注管理の見直しによる短納期対応の強化。効果：新規取引先の獲得と受注単価の改善。"
+  },
+  {
+    "id": "example_service",
+    "doc_type": "form2_example",
+    "title": "様式2 記載例（サービス業）",
+    "industry": "service",
+    "subsidyId": "jizokuka_r20",
+    "source_url": "https://www.jizokukahojokin.info/",
+    "text": "【サービス業の記載例（デモ用）】企業概要：個人向けの教室・サロン等のサービス業。顧客ニーズと市場の動向：体験予約や口コミ経由の集客が増加。強み：きめ細かい個別対応と指導者の専門性。経営方針・目標：専門性を可視化し新規顧客の体験から定着につなげる。事業名：専門性を伝える情報発信と体験予約導線の整備。販路開拓：予約サイト・SNSでの発信、体験メニューの設計。効果：新規体験者数と継続率の向上による売上の安定。"
+  },
+  {
+    "id": "example_lodging",
+    "doc_type": "form2_example",
+    "title": "様式2 記載例（宿泊業）",
+    "industry": "lodging",
+    "subsidyId": "jizokuka_r20",
+    "source_url": "https://www.jizokukahojokin.info/",
+    "text": "【宿泊業の記載例（デモ用）】企業概要：小規模な旅館・ホテル。顧客ニーズと市場の動向：観光回復と体験型ニーズの高まり。強み：地域資源を活かした体験提供と立地。経営方針・目標：地域体験を打ち出し直予約の比率を高める。事業名：地域体験を訴求する自社予約サイトの強化。販路開拓：多言語対応の情報発信、体験プランの造成。効果：直予約比率の向上と客単価の改善。"
+  },
+  {
+    "id": "subsidy_info_jizokuka",
+    "doc_type": "subsidy_info",
+    "title": "制度情報：小規模事業者持続化補助金",
+    "subsidyId": "jizokuka_r20",
+    "source_url": "https://www.jizokukahojokin.info/",
+    "text": "小規模事業者持続化補助金〈一般型・通常枠〉。販路開拓や生産性向上の取組を支援する国の制度。補助上限は通常枠50万円（特例で上乗せ、創業型は最大250万円）、補助率2/3（賃金引上げ特例かつ赤字事業者は3/4）。申請は電子申請のみ（Jグランツ、GビズIDプライム必須）。窓口・様式4発行は福山商工会議所。タグ：販路開拓、集客、新規顧客、広告宣伝、ウェブサイト、生産性向上、業務効率化、創業。"
+  },
+  {
+    "id": "subsidy_info_fukuyama_energy",
+    "doc_type": "subsidy_info",
+    "title": "制度情報：事業者向け 創エネ・蓄エネ・省エネ設備導入等補助金（福山市）",
+    "subsidyId": "fukuyama_energy",
+    "source_url": "https://www.city.fukuyama.hiroshima.jp/",
+    "text": "福山市の事業者向け補助金。太陽光・蓄電池・高効率空調・換気・照明・給湯・コージェネ等の設備導入を支援。予算枠到達で早期終了の可能性があり最新確認が必要。問い合わせは福山市環境総務課 084-928-1115。タグ：設備導入、省エネ、創エネ、蓄エネ、太陽光、蓄電池、脱炭素。"
+  },
+  {
+    "id": "subsidy_info_fukuyama_diag",
+    "doc_type": "subsidy_info",
+    "title": "制度情報：省エネ診断補助金（福山市）",
+    "subsidyId": "fukuyama_energy_diagnosis",
+    "source_url": "https://www.city.fukuyama.hiroshima.jp/",
+    "text": "福山市の省エネ診断補助金。省エネ診断を実施する市内中小企業者を支援。予算枠到達で早期終了の可能性があり最新確認が必要。問い合わせは福山市環境総務課 084-928-1115。タグ：省エネ、省エネ診断、脱炭素、コスト削減。"
+  },
+  {
+    "id": "subsidy_info_fukuyama_green",
+    "doc_type": "subsidy_info",
+    "title": "制度情報：グリーンな企業賃上げ環境整備支援事業補助金（福山市）",
+    "subsidyId": "fukuyama_green_wageup",
+    "source_url": "https://www.city.fukuyama.hiroshima.jp/",
+    "text": "福山市の補助金。賃上げ・環境整備の取組を支援。予算枠到達で早期終了の可能性があり最新確認が必要。タグ：賃上げ、環境整備、脱炭素、職場環境。"
+  },
+  {
+    "id": "subsidy_info_hiroshima_lodging",
+    "doc_type": "subsidy_info",
+    "title": "制度情報：宿泊税システム整備費補助金（広島県）",
+    "subsidyId": "hiroshima_lodging_tax_system",
+    "source_url": "https://www.pref.hiroshima.lg.jp/",
+    "text": "広島県の補助金。宿泊事業者の課税対応システム整備を支援。予算枠到達で早期終了の可能性があり最新確認が必要。タグ：宿泊、システム整備、課税対応、DX、設備導入。"
+  }
+]

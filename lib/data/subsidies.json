@@ -1,0 +1,111 @@
+[
+  {
+    "id": "jizokuka_r20",
+    "name": "小規模事業者持続化補助金〈一般型・通常枠〉",
+    "authority": "国",
+    "summary": "小規模事業者が経営計画に基づいて行う販路開拓・生産性向上の取組を支援する国の制度。様式2（経営計画書兼補助事業計画書①）の作成が必要。",
+    "target_tags": [
+      "販路開拓",
+      "新規顧客",
+      "集客",
+      "広告宣伝",
+      "ウェブサイト",
+      "チラシ",
+      "店舗改装",
+      "新商品",
+      "展示会",
+      "生産性向上",
+      "業務効率化",
+      "創業"
+    ],
+    "subsidy_cap": "通常枠50万円（各種特例の活用で上乗せ。創業型は最大250万円）",
+    "subsidy_rate": "2/3（賃金引上げ特例の適用かつ赤字事業者は3/4）",
+    "eligibility_note": "小規模事業者であること。常時使用する従業員の数で判定する（商業・サービス業は5人以下、宿泊・娯楽業および製造業その他は20人以下）。",
+    "contact": "福山商工会議所（申請窓口・様式4発行）",
+    "application_route": "電子申請のみ（Jグランツ）。郵送不可。GビズIDプライムの取得が必要。",
+    "needs_latest_check": true,
+    "source_url": "https://www.jizokukahojokin.info/",
+    "program": {
+      "round": "第20回",
+      "schedule": [
+        { "label": "公募要領公開", "value": "2026/5/27" },
+        { "label": "申請受付", "value": "2026/11/5 〜 12/15 17:00" },
+        { "label": "様式4発行受付締切", "value": "2026/12/4（申請締切の約1週間前）" }
+      ],
+      "supportsForm2Draft": true
+    }
+  },
+  {
+    "id": "fukuyama_energy",
+    "name": "事業者向け 創エネ・蓄エネ・省エネ設備導入等補助金",
+    "authority": "福山市",
+    "summary": "太陽光・蓄電池・高効率空調／換気／照明／給湯・コージェネ等の設備導入を支援する福山市の補助金。",
+    "target_tags": [
+      "設備導入",
+      "省エネ",
+      "創エネ",
+      "蓄エネ",
+      "太陽光",
+      "蓄電池",
+      "空調",
+      "換気",
+      "照明",
+      "給湯",
+      "コージェネ",
+      "脱炭素"
+    ],
+    "subsidy_cap": "要最新確認（公募要領で確認）",
+    "subsidy_rate": "要最新確認（公募要領で確認）",
+    "eligibility_note": "対象設備を導入する市内事業者。予算枠到達で早期終了の可能性あり。",
+    "contact": "福山市 環境総務課 084-928-1115",
+    "application_route": "福山市の要綱に従う（要最新確認）",
+    "needs_latest_check": true,
+    "source_url": "https://www.city.fukuyama.hiroshima.jp/",
+    "municipalities": ["福山市"]
+  },
+  {
+    "id": "fukuyama_energy_diagnosis",
+    "name": "省エネ診断補助金",
+    "authority": "福山市",
+    "summary": "省エネ診断を実施する市内中小企業者を支援する福山市の補助金。",
+    "target_tags": ["省エネ", "省エネ診断", "脱炭素", "コスト削減"],
+    "subsidy_cap": "要最新確認（公募要領で確認）",
+    "subsidy_rate": "要最新確認（公募要領で確認）",
+    "eligibility_note": "省エネ診断を実施する市内中小企業者。予算枠到達で早期終了の可能性あり。",
+    "contact": "福山市 環境総務課 084-928-1115",
+    "application_route": "福山市の要綱に従う（要最新確認）",
+    "needs_latest_check": true,
+    "source_url": "https://www.city.fukuyama.hiroshima.jp/",
+    "municipalities": ["福山市"]
+  },
+  {
+    "id": "fukuyama_green_wageup",
+    "name": "グリーンな企業賃上げ環境整備支援事業補助金",
+    "authority": "福山市",
+    "summary": "賃上げ・環境整備の取組を支援する福山市の補助金。",
+    "target_tags": ["賃上げ", "環境整備", "脱炭素", "人材", "職場環境"],
+    "subsidy_cap": "要最新確認（公募要領で確認）",
+    "subsidy_rate": "要最新確認（公募要領で確認）",
+    "eligibility_note": "賃上げ・環境整備に取り組む市内事業者。予算枠到達で早期終了の可能性あり。",
+    "contact": "福山市",
+    "application_route": "福山市の要綱に従う（要最新確認）",
+    "needs_latest_check": true,
+    "source_url": "https://www.city.fukuyama.hiroshima.jp/",
+    "municipalities": ["福山市"]
+  },
+  {
+    "id": "hiroshima_lodging_tax_system",
+    "name": "宿泊税システム整備費補助金",
+    "authority": "広島県",
+    "summary": "宿泊事業者の課税対応システム整備を支援する広島県の補助金。",
+    "target_tags": ["宿泊", "システム整備", "課税対応", "DX", "設備導入"],
+    "subsidy_cap": "要最新確認（公募要領で確認）",
+    "subsidy_rate": "要最新確認（公募要領で確認）",
+    "eligibility_note": "宿泊事業者の課税対応システム整備。予算枠到達で早期終了の可能性あり。",
+    "contact": "広島県",
+    "application_route": "広島県の要綱に従う（要最新確認）",
+    "needs_latest_check": true,
+    "source_url": "https://www.pref.hiroshima.lg.jp/",
+    "municipalities": ["福山市", "広島県内"]
+  }
+]
